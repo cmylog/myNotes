@@ -5,6 +5,7 @@ My study notes, organized by topic.
 ## Collections
 
 - [Backend from First Principles](backend-from-first-principles/README.md) — backend fundamentals, HTTP, databases, security, scaling, and deployment.
+- [Real Developer Life in IT](real-developer-life-in-it/README.md) — developer workflows, teamwork, production, cloud, AI tools, and career growth.
 
 ## Updating from Obsidian
 
@@ -18,6 +19,16 @@ git commit -m "Update backend notes"
 git push
 ```
 
-The exporter converts Obsidian links into relative Markdown links. References to notes outside this collection appear as plain text until those collections are published. If a source note is renamed or deleted, remove its old published file before committing.
+To refresh the Real Developer Life in IT notes:
+
+```sh
+python3 scripts/export_backend.py "/path/to/obsidian_notes" --collection real-developer-life-in-it
+git diff
+git add real-developer-life-in-it
+git commit -m "Update developer life notes"
+git push
+```
+
+The exporter converts Obsidian links into relative Markdown links, including links to other published collections listed in the script. References to unpublished notes appear as plain text. If a source note is renamed or deleted, remove its old published file before committing.
 
 Future collections will have their own top-level folders.
