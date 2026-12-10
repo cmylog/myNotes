@@ -725,6 +725,7 @@ The advice: **rent unless forced otherwise.** Two legitimate exceptions:
 
 - [01 — How an AI Model Uses a Computer](01%20-%20How%20an%20AI%20Model%20Uses%20a%20Computer.md) — the five desktop programs, the executor, and the screenshot pipeline this machine runs.
 - [02 — How AI Agents Read the Desktop — The Accessibility Tree](02%20-%20How%20AI%20Agents%20Read%20the%20Desktop%20-%20The%20Accessibility%20Tree.md) — the structure-first reading that the control API of a managed computer may or may not expose.
+- [04 — AI Harness: An In-Depth Explanation](04%20-%20AI%20Harness%20-%20An%20In-Depth%20Explanation.md) — the sandbox, permission, and verification layers this note shows in their concrete form.
 - Day 4 — Containers with Docker — the layering and isolation ideas reused by copy-on-write disks.
 
 ## Source

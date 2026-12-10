@@ -677,6 +677,7 @@ Known failure modes worth carrying forward:
 
 - [01 — How an AI Model Uses a Computer](01%20-%20How%20an%20AI%20Model%20Uses%20a%20Computer.md) — the pixel loop this note improves on: screenshots, patches, scaling, the executor, and why the pointer-based approach is slow.
 - [03 — How an AI Agent's Cloud Computer Works](03%20-%20How%20an%20AI%20Agent%27s%20Cloud%20Computer%20Works.md) — the third part: the virtual machine, snapshot, and template machinery underneath the executor.
+- [04 — AI Harness: An In-Depth Explanation](04%20-%20AI%20Harness%20-%20An%20In-Depth%20Explanation.md) — the harness view of the same problem: why a model needs context, memory, tools, verification, and permissions before it can act usefully.
 - Network Ports Explained — local connections between the agent loop, the executor, and a rented GPU.
 
 ## Source
