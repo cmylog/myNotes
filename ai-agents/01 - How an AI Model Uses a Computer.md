@@ -661,6 +661,7 @@ These agents are slow, expensive, and can go in circles — and now the reasons 
 - [02 — How AI Agents Read the Desktop — The Accessibility Tree](02%20-%20How%20AI%20Agents%20Read%20the%20Desktop%20-%20The%20Accessibility%20Tree.md) — the sequel: reading the application's own structure instead of guessing from pixels.
 - [03 — How an AI Agent's Cloud Computer Works](03%20-%20How%20an%20AI%20Agent%27s%20Cloud%20Computer%20Works.md) — the machine these steps run on: virtual machines, resumed snapshots, templates, and copy-on-write disks.
 - [04 — AI Harness: An In-Depth Explanation](04%20-%20AI%20Harness%20-%20An%20In-Depth%20Explanation.md) — the wider view: context, memory, tools, verification, and permissions around any model.
+- [05 — DeepSeek Harness: Agentic AI Crash Course](05%20-%20DeepSeek%20Harness%20-%20Agentic%20AI%20Crash%20Course.md) — the practical counterpart: installing a harness, writing a spec, and turning trust into checks.
 - Network Ports Explained — the local connection between the outside agent loop and the executor server inside the machine.
 
 ## Source

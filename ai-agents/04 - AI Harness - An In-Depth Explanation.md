@@ -399,6 +399,7 @@ The talk goes further: the major leaps models made over roughly the preceding si
 - [01 — How an AI Model Uses a Computer](01%20-%20How%20an%20AI%20Model%20Uses%20a%20Computer.md) — the same model-only-writes-text premise, worked out for a desktop: tool calls, the loop, and an executor.
 - [02 — How AI Agents Read the Desktop — The Accessibility Tree](02%20-%20How%20AI%20Agents%20Read%20the%20Desktop%20-%20The%20Accessibility%20Tree.md) — tools that return structure instead of pixels, and why verification beats guessing.
 - [03 — How an AI Agent's Cloud Computer Works](03%20-%20How%20an%20AI%20Agent%27s%20Cloud%20Computer%20Works.md) — the sandbox and isolation ideas this note treats conceptually.
+- [05 — DeepSeek Harness: Agentic AI Crash Course](05%20-%20DeepSeek%20Harness%20-%20Agentic%20AI%20Crash%20Course.md) — the same five parts, seen from inside one product: modes, skills, sub agents, and guards.
 
 ## Source
 
