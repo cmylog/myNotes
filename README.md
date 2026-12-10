@@ -7,6 +7,7 @@ My study notes, organized by topic.
 - [Backend from First Principles](backend-from-first-principles/README.md) — backend fundamentals, HTTP, databases, security, scaling, and deployment.
 - [Real Developer Life in IT](real-developer-life-in-it/README.md) — developer workflows, teamwork, production, cloud, AI tools, and career growth.
 - [Productivity and Time Management](productivity-and-time-management/README.md) — prioritization, focus, daily planning, habits, and routines.
+- [AI Agents](ai-agents/README.md) — how agents use a computer: tool calls, accessibility trees, and cloud virtual machines.
 
 ## Updating from Obsidian
 
@@ -39,6 +40,16 @@ python3 scripts/export_backend.py "/path/to/obsidian_notes" --collection product
 git diff
 git add productivity-and-time-management
 git commit -m "Update productivity notes"
+git push
+```
+
+To refresh the AI Agents notes:
+
+```sh
+python3 scripts/export_backend.py "/path/to/obsidian_notes" --collection ai-agents
+git diff
+git add ai-agents
+git commit -m "Update AI agents notes"
 git push
 ```
 

@@ -1,0 +1,24 @@
+---
+tags:
+  - ai-agents
+  - computer-use
+  - beginner
+source: "How an AI model uses a computer (three-part YouTube series)"
+created: 2026-12-10
+status: in-progress
+---
+
+# AI Agents
+
+Study notes on how an AI agent actually operates a computer: what the model can and cannot do, the machine it drives, how it reads a screen or an application's structure, and the cloud virtual machines that run it.
+
+The point of the series is that a language model only reads and writes text. Everything that looks like clicking, typing, or scrolling is a program the agent's author wrote, reacting to a structured request from the model. Once you see that split, the behaviour of these agents — including why they are slow, expensive, and sometimes go in circles — becomes explainable rather than mysterious.
+
+## Notes
+
+1. [01 — How an AI Model Uses a Computer](01%20-%20How%20an%20AI%20Model%20Uses%20a%20Computer.md): tool calls, the agent loop, the virtual display machine, input injection, what a screenshot really costs, grounding, batching, and prompt caching.
+
+## Source
+
+- Three-part YouTube series on how agents use a computer. Written from the transcripts you provided, following each video's teaching order. Sponsor segments were left out; demonstrations and measurements are the speaker's reported results.
+- Part 2 covers desktop applications on Linux, comparing macOS and Windows; browser-internal page reading and phones are out of scope there. Part 3 covers Linux machines only.
