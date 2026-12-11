@@ -679,6 +679,7 @@ Known failure modes worth carrying forward:
 - [03 — How an AI Agent's Cloud Computer Works](03%20-%20How%20an%20AI%20Agent%27s%20Cloud%20Computer%20Works.md) — the third part: the virtual machine, snapshot, and template machinery underneath the executor.
 - [04 — AI Harness: An In-Depth Explanation](04%20-%20AI%20Harness%20-%20An%20In-Depth%20Explanation.md) — the harness view of the same problem: why a model needs context, memory, tools, verification, and permissions before it can act usefully.
 - [05 — DeepSeek Harness: Agentic AI Crash Course](05%20-%20DeepSeek%20Harness%20-%20Agentic%20AI%20Crash%20Course.md) — one harness in practice, including what its verification sub agents are told to check.
+- [06 — MCP Crash Course](06%20-%20MCP%20Crash%20Course%20-%20Everything%20You%20Need%20to%20Know.md) — the other half of the tool story: where a browser-reading tool can save tokens, and where it cannot go.
 - Network Ports Explained — local connections between the agent loop, the executor, and a rented GPU.
 
 ## Source

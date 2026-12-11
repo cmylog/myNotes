@@ -662,6 +662,7 @@ These agents are slow, expensive, and can go in circles — and now the reasons 
 - [03 — How an AI Agent's Cloud Computer Works](03%20-%20How%20an%20AI%20Agent%27s%20Cloud%20Computer%20Works.md) — the machine these steps run on: virtual machines, resumed snapshots, templates, and copy-on-write disks.
 - [04 — AI Harness: An In-Depth Explanation](04%20-%20AI%20Harness%20-%20An%20In-Depth%20Explanation.md) — the wider view: context, memory, tools, verification, and permissions around any model.
 - [05 — DeepSeek Harness: Agentic AI Crash Course](05%20-%20DeepSeek%20Harness%20-%20Agentic%20AI%20Crash%20Course.md) — the practical counterpart: installing a harness, writing a spec, and turning trust into checks.
+- [06 — MCP Crash Course](06%20-%20MCP%20Crash%20Course%20-%20Everything%20You%20Need%20to%20Know.md) — how the tools those agents call are exposed as a protocol, and how one malicious server abused it.
 - Network Ports Explained — the local connection between the outside agent loop and the executor server inside the machine.
 
 ## Source

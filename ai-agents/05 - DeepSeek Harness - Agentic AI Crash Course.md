@@ -667,6 +667,7 @@ So treat this note as a solid foundation for daily use, not a complete reference
 - [01 — How an AI Model Uses a Computer](01%20-%20How%20an%20AI%20Model%20Uses%20a%20Computer.md) — what a tool call actually is, and the agent loop that a harness like this runs.
 - [03 — How an AI Agent's Cloud Computer Works](03%20-%20How%20an%20AI%20Agent%27s%20Cloud%20Computer%20Works.md) — containers, isolation, and why "run it in a container" is a real answer to the permission problem.
 - [02 — How AI Agents Read the Desktop — The Accessibility Tree](02%20-%20How%20AI%20Agents%20Read%20the%20Desktop%20-%20The%20Accessibility%20Tree.md) — what a verifier driving a browser is really reading.
+- [06 — MCP Crash Course](06%20-%20MCP%20Crash%20Course%20-%20Everything%20You%20Need%20to%20Know.md) — the MCP segment this note promised but did not cover: servers, tools, scopes, and the security record.
 
 ## Source
 
