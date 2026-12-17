@@ -559,6 +559,7 @@ MCP earns its place when **the AI host must discover and reuse capabilities acro
 - [05 — DeepSeek Harness: Agentic AI Crash Course](05%20-%20DeepSeek%20Harness%20-%20Agentic%20AI%20Crash%20Course.md) — a harness in daily use, where MCP is one of the expected extension paths.
 - [01 — How an AI Model Uses a Computer](01%20-%20How%20an%20AI%20Model%20Uses%20a%20Computer.md) — the tool-call mechanism underneath, worked out for a desktop.
 - [03 — How an AI Agent's Cloud Computer Works](03%20-%20How%20an%20AI%20Agent%27s%20Cloud%20Computer%20Works.md) — why handing a model access to a whole machine is a different bet from handing it named tools.
+- [07 — Local AI: Getting Started with Local Models](07%20-%20Local%20AI%20-%20Getting%20Started%20with%20Local%20Models.md) — which of these tools a local model can actually drive, and the small-model failure of choosing the wrong one.
 
 ## Source
 
