@@ -728,6 +728,7 @@ The advice: **rent unless forced otherwise.** Two legitimate exceptions:
 - [04 — AI Harness: An In-Depth Explanation](04%20-%20AI%20Harness%20-%20An%20In-Depth%20Explanation.md) — the sandbox, permission, and verification layers this note shows in their concrete form.
 - [05 — DeepSeek Harness: Agentic AI Crash Course](05%20-%20DeepSeek%20Harness%20-%20Agentic%20AI%20Crash%20Course.md) — the same containment advice applied: run the harness in a container rather than trusting a permission prompt.
 - [06 — MCP Crash Course](06%20-%20MCP%20Crash%20Course%20-%20Everything%20You%20Need%20to%20Know.md) — the alternative to giving an agent a whole machine: give it named tools instead.
+- [07 — Local AI: Getting Started with Local Models](07%20-%20Local%20AI%20-%20Getting%20Started%20with%20Local%20Models.md) — the opposite arrangement: no rented machine at all, with the model and everything else on your desk.
 - Day 4 — Containers with Docker — the layering and isolation ideas reused by copy-on-write disks.
 
 ## Source
