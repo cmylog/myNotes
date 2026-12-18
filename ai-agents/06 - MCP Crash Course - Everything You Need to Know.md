@@ -555,6 +555,7 @@ MCP earns its place when **the AI host must discover and reuse capabilities acro
 
 ## Related notes
 
+- [09 — MCP Explained Simply: What It Is and Why It Exists](09%20-%20MCP%20Explained%20Simply%20-%20What%20It%20Is%20and%20Why%20It%20Exists.md) — the conceptual companion: why MCP exists, what a tool is, stateful context, credential isolation, and the host/client/server flow.
 - [04 — AI Harness: An In-Depth Explanation](04%20-%20AI%20Harness%20-%20An%20In-Depth%20Explanation.md) — where tools sit in the bigger picture, and why verification and permissions surround them.
 - [05 — DeepSeek Harness: Agentic AI Crash Course](05%20-%20DeepSeek%20Harness%20-%20Agentic%20AI%20Crash%20Course.md) — a harness in daily use, where MCP is one of the expected extension paths.
 - [01 — How an AI Model Uses a Computer](01%20-%20How%20an%20AI%20Model%20Uses%20a%20Computer.md) — the tool-call mechanism underneath, worked out for a desktop.
