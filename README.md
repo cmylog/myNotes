@@ -8,6 +8,7 @@ My study notes, organized by topic.
 - [Real Developer Life in IT](real-developer-life-in-it/README.md) — developer workflows, teamwork, production, cloud, AI tools, and career growth.
 - [Productivity and Time Management](productivity-and-time-management/README.md) — prioritization, focus, daily planning, habits, and routines.
 - [AI Agents](ai-agents/README.md) — how agents use a computer: tool calls, accessibility trees, and cloud virtual machines.
+- [System Design](system-design/README.md) — software architecture and system design: MVC, monoliths, three-tier architecture, and scaling.
 
 ## Updating from Obsidian
 
@@ -50,6 +51,16 @@ python3 scripts/export_backend.py "/path/to/obsidian_notes" --collection ai-agen
 git diff
 git add ai-agents
 git commit -m "Update AI agents notes"
+git push
+```
+
+To refresh the System Design notes:
+
+```sh
+python3 scripts/export_backend.py "/path/to/obsidian_notes" --collection system-design
+git diff
+git add system-design
+git commit -m "Update system design notes"
 git push
 ```
 
