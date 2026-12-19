@@ -17,6 +17,7 @@ The central idea is to keep three levels separate. A **design pattern** organize
 ## Notes
 
 1. [01 — Introduction to System Design: MVC and Three-Tier Architecture](01%20-%20Introduction%20to%20System%20Design%20-%20MVC%20and%20Three-Tier%20Architecture.md) — design patterns versus architecture versus system design, the MVC request flow, the monolith, the three-tier architecture, example stacks and hosting, and the scaling trade-offs of splitting services.
+2. [02 — Essential System Design Concepts](02%20-%20Essential%20System%20Design%20Concepts%20You%20Should%20Know%20-%20System%20Design%20Tutorial.md) — a vocabulary tour: distributed systems, availability and the nines, reliability, consistency (strong and eventual), scalability, elasticity, single points of failure, redundancy, fault tolerance, replication, latency, ACID, partitioning, sharding, caching, and serverless.
 
 ## Source
 
