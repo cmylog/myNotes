@@ -9,6 +9,7 @@ My study notes, organized by topic.
 - [Productivity and Time Management](productivity-and-time-management/README.md) — prioritization, focus, daily planning, habits, and routines.
 - [AI Agents](ai-agents/README.md) — how agents use a computer: tool calls, accessibility trees, and cloud virtual machines.
 - [System Design](system-design/README.md) — software architecture and system design: MVC, monoliths, three-tier architecture, and scaling.
+- [Software Performance](software-performance/README.md) — where latency comes from (work, transmission, waiting), the trade-offs behind performance tricks, and how to reason about slow software.
 
 ## Updating from Obsidian
 
@@ -61,6 +62,16 @@ python3 scripts/export_backend.py "/path/to/obsidian_notes" --collection system-
 git diff
 git add system-design
 git commit -m "Update system design notes"
+git push
+```
+
+To refresh the Software Performance notes:
+
+```sh
+python3 scripts/export_backend.py "/path/to/obsidian_notes" --collection software-performance
+git diff
+git add software-performance
+git commit -m "Update software performance notes"
 git push
 ```
 

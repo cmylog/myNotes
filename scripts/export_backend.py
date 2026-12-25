@@ -13,6 +13,7 @@ collections = {
     "productivity-and-time-management": "Productivity and Time Management",
     "ai-agents": "AI Agents",
     "system-design": "System Design",
+    "software-performance": "Software Performance",
 }
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("vault", type=Path, help="Path to the Obsidian vault")
